@@ -21,6 +21,13 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "33",
+          "date": "2026-12-09T16:36:28Z",
+          "downloadURL": "https://github.com/FabWood03/limen-dist/releases/download/v1.0.0-33/limen.ipa",
+          "size": 12060061
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "31",
           "date": "2026-12-02T20:53:50Z",
           "downloadURL": "https://github.com/FabWood03/limen-dist/releases/download/v1.0.0-31/limen.ipa",
